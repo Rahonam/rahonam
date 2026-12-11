@@ -1,42 +1,121 @@
-# Hi there! 👋 I'm Manohar
+# Hi, I'm Manohar Kumar 👋
 
-I'm a passionate and results-driven Full Stack Developer with expertise in a range of technologies. Welcome to my GitHub profile!
+### Software Engineer | Distributed Systems | Financial Technology | Observability
 
-## 🔧 Core Skills
+Software Engineer with experience building backend services, data-driven applications, and scalable enterprise platforms.
 
-- **JavaScript**: Crafting dynamic and interactive web applications.
-- **Python**: Powering backend services and data analysis.
+My experience spans financial indices, financial technology, credit-risk and fraud decisioning, enterprise monitoring and observability, marketplace payments, and travel technology.
 
-## 🚀 Frameworks
+I enjoy working on backend architecture, API integrations, distributed systems, data processing, and automating complex business workflows.
 
-- **Angular**: Building scalable and robust frontend applications.
-- **Django**: Creating powerful and secure backends.
-- **React**: Crafting modern and efficient user interfaces.
+---
 
-## 🛢️ Databases
+## 🛠️ Technical Skills
 
-- **PostgreSQL**: Ensuring data integrity and efficiency.
-- **Firestore**: Leveraging NoSQL for flexible and scalable databases.
+### Programming & Backend Development
+- **Languages:** Python, SQL, JavaScript, TypeScript
+- **Frameworks:** FastAPI, Django REST Framework, Angular, React, Ionic
+- **API Development:** REST APIs, GraphQL, WebSocket
 
-## ☁️ Cloud and Deployment
+### Distributed Systems & Messaging
+- Apache Pulsar
+- Google Cloud Pub/Sub
+- Event-driven architecture
+- Publish/Subscribe messaging
+- Webhooks
+- Multi-tenant systems
 
-- **Docker**: Containerizing applications for seamless deployment.
-- **Kubernetes**: Orchestrating and automating containerized applications.
-- **Lambda Functions**: Implementing serverless architecture.
-- **Google Cloud Platform (GCP)**: Harnessing the power of the cloud.
+### Monitoring & Observability
+- Zabbix API integrations
+- Prometheus
+- Infrastructure monitoring
+- Operational dashboards
+- Monitoring data processing
 
-## 🎨 Design
+### Cloud & Infrastructure
+- Google Cloud Platform (GCP)
+- BigQuery
+- Cloud Run & Cloud Run Jobs
+- Google Cloud Storage
+- Docker
+- Terraform
+- Git
 
-- **Figma**: Translating ideas into visually appealing and user-friendly designs.
+### Data & Machine Learning Platforms
+- PostgreSQL
+- Microsoft SQL Server
+- Firestore
+- MLflow
+- ML Graphs
+- Model Foundry
 
-## 🌱 Currently Learning
+### Product & Platform Integrations
+- Stripe Connect — Marketplace and multi-vendor payments
+- Skeps — Buy Now, Pay Later (BNPL)
+- Duffel Flights APIs — Travel and flight booking integrations
 
-- **NodeJS**: Crafting server-side magic with JavaScript.
-- **NextJS**: Building blazing-fast React applications seamlessly.
+---
 
-## 📫 Let's Connect
+## 🏢 Domain Experience
 
-- [LinkedIn](https://www.linkedin.com/in/rahonam/)
-- [LeetCode](https://leetcode.com/rahonam/)
+**Financial Indices & Financial Data**
+- Index methodologies and periodic index reviews
+- Index and attribute onboarding workflows
+- Financial data processing and calculation pipelines
+- BigQuery-based data workflows
 
-Feel free to explore my repositories and collaborate on exciting projects! 🚀
+**Financial Technology & Risk Decisioning**
+- Credit-risk and fraud-management decision workflows
+- Configurable rule engines
+- Data enrichment and third-party integrations
+- Multi-tenant decisioning platforms
+
+**Enterprise Monitoring & Observability**
+- Server, network, database, and storage monitoring
+- Infrastructure monitoring coverage
+- Monitoring API integrations
+- Operational dashboards and automation
+
+**Payments & Marketplace Platforms**
+- Multi-vendor payment integrations
+- Stripe Connect
+- Buy Now, Pay Later (BNPL) integrations
+- Merchant-facing applications
+
+**Travel Technology**
+- Flight booking and travel management workflows
+- Flight API integrations
+- Consumer and supplier-facing applications
+
+---
+
+## 🏗️ Engineering Interests
+
+Things I enjoy exploring and building:
+
+- Scalable Python backend applications
+- Distributed systems and asynchronous processing
+- Event-driven architectures and messaging platforms
+- API design and system integration
+- Data processing and automation
+- Cloud-native application architecture
+- AI/ML-powered application workflows
+
+---
+
+## 📚 Currently Exploring
+
+- Generative AI and LLM application development
+- Local LLM inference and model serving
+- AI-assisted application architectures
+- Modern Python backend engineering
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in discussing backend engineering, distributed systems, financial technology, and interesting software architecture problems.
+
+- **GitHub:** [GitHub Profile](https://github.com/rahonam)
+- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/rahonam/)
+
